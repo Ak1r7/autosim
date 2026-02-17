@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dirt Rally 2 Wheel - Полное описание кнопок</title>
+<link rel="stylesheet" href="../assets/css/style.css" />
+
+</head>
+<body>
+
+<h1>Dirt Rally 2 — Полное назначение кнопок руля</h1>
+
+<div class="container">
+  <img src="../assets/image/rally.jpg" alt="Dirt Rally 2 Wheel" />
+
+<script src="../assets/js/script.js"></script>
+</div>
+
+<div class="info-panel" id="infoPanel">
+  Нажмите на любую кнопку на руле, чтобы увидеть её назначение.
+</div>
+
+<script>
+
+const buttonInfo = {
+1:"📷 Переключение камеры — меняет вид (кабина, капот, внешний вид).",
+2:"⬆ Повышение передачи — переключение вверх при ручной КПП.",
+3:"⬇ Понижение передачи — переключение вниз.",
+4:"🔄 Быстрый рестарт гонки.",
+5:"🗺 Открытие карты фестиваля.",
+6:"📊 Телеметрия автомобиля (давление, обороты, температура).",
+7:"⚙ Быстрые настройки машины.",
+8:"🎮 Открытие игрового меню.",
+13:"🔁 Переключение режима дрифта.",
+14:"🚨 Аварийные сигналы / сигнал.",
+19:"📡 Онлайн-режим / Convoy.",
+20:"📸 Фоторежим.",
+21:"🎥 Повтор гонки.",
+22:"◀ Левый лепесток — понижение передачи.",
+23:"🕹 Левый стик — навигация по меню.",
+24:"🔘 Подтверждение действия.",
+25:"📋 Открытие списка заданий.",
+32:"▶ Правый лепесток — повышение передачи.",
+33:"🚀 Активация Boost / Launch Control.",
+34:"🔍 Увеличение карты.",
+35:"🎮 Дополнительная пользовательская кнопка.",
+36:"🕹 Правый стик — управление обзором.",
+37:"📢 Быстрая эмоция / сигнал игрокам.",
+38:"⚡ Специальная функция (зависит от настроек профиля)."
+};
+
+function showInfo(number, element) {
+  const panel = document.getElementById("infoPanel");
+
+  document.querySelectorAll('.button').forEach(btn => btn.classList.remove('active'));
+  element.classList.add('active');
+
+  panel.classList.remove('show');
+  setTimeout(() => {
+    panel.innerText = buttonInfo[number] || "Информация не найдена.";
+    panel.classList.add('show');
+  }, 150);
+}
+
+</script>
+
+</body>
+</html>
