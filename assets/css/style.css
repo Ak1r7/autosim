@@ -76,3 +76,57 @@ h1 {
   }
 }
 
+* {
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #111;
+}
+
+header .logo a {
+      font-weight: bold;
+      font-size: 24px;
+      color: white;
+      margin-right: 40px;
+}
+
+nav .menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav .menu li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav .menu li a:hover {
+    color: #46ace0;
+}
+
+main {
+    padding: 40px 30px;
+}
+
+#hero {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+section {
+    margin-top: 40px;
+    padding: 20px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    color: black;
+}
